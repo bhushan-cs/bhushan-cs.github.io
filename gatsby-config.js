@@ -2,12 +2,14 @@ const config = require('./src/config');
 
 module.exports = {
   siteMetadata: {
-    title: 'Bhushan kumar',
+    title: 'Bhushan Kumar | Senior Software Engineer',
     description:
-      'Bhushan Kumar is a software engineer who specializes in building exceptional Magento 2 eCommerce websites.',
-    siteUrl: 'https://bhushan-cs.github.io', // No trailing slash allowed!
+      'Senior Software Engineer with 10+ years building scalable backend systems, APIs, and web apps in Python, Laravel, Node.js, React, and AWS. Open to full-time & freelance roles.',
+    siteUrl: 'https://bhushan-cs.github.io', // No trailing slash allowed! This is important for sitemap generation
     image: '/og.png', // Path to your image you placed in the 'static' folder
     twitterUsername: '',
+    keywords:
+      'Senior Software Engineer, Backend Architect, Full Stack Developer, Python, PHP, Laravel, Node.js, React, Next.js, WordPress, Magento 2, Adobe Commerce, AWS, Distributed Systems, Freelance Developer',
   },
   plugins: [
     `gatsby-plugin-react-helmet`,
@@ -153,6 +155,32 @@ module.exports = {
       resolve: `gatsby-plugin-google-analytics`,
       options: {
         trackingId: 'UA-45666519-2',
+      },
+    },
+    {
+      resolve: `gatsby-plugin-sitemap`,
+      options: {
+        output: '/sitemap',
+        query: `
+          {
+            site {
+              siteMetadata {
+                siteUrl
+              }
+            }
+            allSitePage {
+              nodes {
+                path
+              }
+            }
+          }
+        `,
+        resolvePages: ({ allSitePage: { nodes: allPages } }) => allPages.map(page => ({ ...page })),
+        serialize: ({ path }) => ({
+          url: path,
+          changefreq: `weekly`,
+          priority: path === '/' ? 1.0 : 0.7,
+        }),
       },
     },
   ],

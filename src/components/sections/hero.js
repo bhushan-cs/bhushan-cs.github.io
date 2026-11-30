@@ -59,12 +59,15 @@ const Hero = () => {
   }, []);
 
   const one = <h1>Hi, my name is</h1>;
-  const two = <h2 className="big-heading">Bhushan kumar.</h2>;
-  const three = <h3 className="big-heading">I build things for the web.</h3>;
+  const two = <h2 className="big-heading">Bhushan Kumar.</h2>;
+  const three = <h3 className="big-heading">I architect scalable web systems.</h3>;
   const four = (
     <>
       <p>
-        I’m a software engineer specializing in building exceptional Magento 2 eCommerce websites.
+        I'm a Senior Software Engineer with 10+ years of experience building resilient backend
+        services, APIs, and full-stack web applications.
+        <br />I specialize in distributed systems, payment and commerce platforms, and cloud-native
+        architectures across Python, Laravel, Node.js, React, and AWS.
       </p>
     </>
   );

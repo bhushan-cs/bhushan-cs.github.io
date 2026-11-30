@@ -125,7 +125,24 @@ const About = () => {
     sr.reveal(revealContainer.current, srConfig());
   }, []);
 
-  const skills = ['JavaScript (ES6+)', 'TypeScript', 'React', 'Eleventy', 'Node.js', 'WordPress'];
+  const skills = [
+    'Python',
+    'PHP / Laravel',
+    'Node.js',
+    'TypeScript / JS',
+    'React / Next.js',
+    'Claude Code / Anthropic SDK',
+    'WordPress',
+    'Magento 2 / Adobe Commerce',
+    'MySQL / Redis',
+    'Elasticsearch',
+    'AWS',
+    'Docker',
+    'REST & GraphQL',
+    'Payment Gateways',
+    'ERP Integrations',
+    'System Design',
+  ];
 
   return (
     <StyledAboutSection id="about" ref={revealContainer}>
@@ -135,30 +152,22 @@ const About = () => {
         <StyledText>
           <div>
             <p>
-              Hello! My name is Brittany and I enjoy creating things that live on the internet. My
-              interest in web development started back in 2012 when I decided to try editing custom
-              Tumblr themes — turns out hacking together a custom reblog button taught me a lot
-              about HTML &amp; CSS!
-            </p>
-
-            <p>
-              Fast-forward to today, and I’ve had the privilege of working at{' '}
-              <a href="https://us.mullenlowe.com/">an advertising agency</a>,{' '}
-              <a href="https://starry.com/">a start-up</a>,{' '}
-              <a href="https://www.apple.com/">a huge corporation</a>, and{' '}
-              <a href="https://scout.camd.northeastern.edu/">a student-led design studio</a>. My
-              main focus these days is building accessible, inclusive products and digital
-              experiences at <a href="https://upstatement.com/">Upstatement</a> for a variety of
-              clients.
-            </p>
-
-            <p>
-              I also recently{' '}
-              <a href="https://www.newline.co/courses/build-a-spotify-connected-app">
-                launched a course
+              Hello! I'm Bhushan, a Senior Software Engineer with 10+ years of experience building
+              resilient backend architectures, high-throughput APIs, and full-stack web platforms.
+              Previously, I worked with{' '}
+              <a href="https://www.cimpress.com" target="_blank" rel="noreferrer">
+                Cimpress (CloudLab)
               </a>{' '}
-              that covers everything you need to build a web app with the Spotify API using Node
-              &amp; React.
+              on B2B customization platforms, dynamic pricing engines, and enterprise ERP
+              integrations, following six years leading custom commerce, payment gateway, and CMS
+              builds.
+            </p>
+
+            <p>
+              Today, I work independently with engineering teams and agencies to ship distributed
+              backends and web applications across Python, Laravel, Node.js, and React. Alongside
+              client work, I build LLM-powered workflows using Claude Code and the Anthropic SDK and
+              audit frontier AI coding agents on complex, multi-file repositories.
             </p>
 
             <p>Here are a few technologies I’ve been working with recently:</p>
